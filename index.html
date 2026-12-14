@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Личное портфолио: учебные проекты, интересы и контакты.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Моё портфолио</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Моё портфолио</a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <a href="#home">Главная</a>
+        <a href="#about">Обо мне</a>
+        <a href="#portfolio">Портфолио</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Личное портфолио</p>
+          <h1>Привет! Это моё портфолио</h1>
+          <p>Здесь я собрал несколько учебных проектов и немного рассказал о том, чем интересуюсь и чему учусь.</p>
+          <a class="button" href="#portfolio">Посмотреть проекты</a>
+        </div>
+        <figure class="hero-photo">
+          <img src="assets/work-photo.webp" alt="Ноутбук с открытым редактором кода">
+          <figcaption>Рабочий процесс</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container narrow">
+        <h2>Обо мне</h2>
+        <p>Я учусь на первом курсе университета и постепенно погружаюсь в мир программирования. Мне интересно разбираться в устройстве компьютеров и узнавать, как с помощью кода можно решать разные задачи. Сейчас в основном изучаю Python и основы алгоритмов, а вместе с ними — математический анализ и линейную алгебру. Теорию стараюсь закреплять на практике: самостоятельно решаю задания и пишу небольшие программы.</p>
+        <p>В дальнейшем мне хотелось бы развиваться в направлении машинного обучения. Пока я укрепляю базовые знания и параллельно знакомлюсь с веб-разработкой: учусь создавать страницы, продумывать их структуру и добавлять простые интерактивные функции. На этом сайте собраны некоторые результаты такой практики; со временем я планирую дополнять его новыми проектами.</p>
+      </div>
+    </section>
+
+    <section class="section works-section" id="portfolio">
+      <div class="container">
+        <h2>Портфолио</h2>
+        <p class="section-intro">Небольшие учебные приложения, на которых я практикую программирование и работу с интерфейсом.</p>
+        <div class="works-grid">
+          <article class="work-item">
+            <a class="work-preview" href="projects/multiplication.html" aria-label="Открыть тренажёр умножения">
+              <div class="preview-title">Тренажёр умножения</div>
+              <div class="preview-question">7 × 8 = ?</div>
+              <div class="preview-row"><span class="preview-input">Ответ</span><span class="preview-button">Проверить</span></div>
+              <div class="preview-note">Проверь свои знания таблицы умножения</div>
+            </a>
+            <a class="work-name" href="projects/multiplication.html">Тренажёр умножения</a>
+          </article>
+
+          <article class="work-item">
+            <a class="work-preview" href="projects/password-generator.html" aria-label="Открыть генератор паролей">
+              <div class="preview-title">Генератор паролей</div>
+              <div class="preview-code">••••••••••••••••</div>
+              <div class="preview-row"><span class="preview-button">Создать пароль</span></div>
+              <div class="preview-note">Настройка длины и типов символов</div>
+            </a>
+            <a class="work-name" href="projects/password-generator.html">Генератор паролей</a>
+          </article>
+
+          <article class="work-item">
+            <a class="work-preview" href="projects/text-analyzer.html" aria-label="Открыть анализатор текста">
+              <div class="preview-title">Анализатор текста</div>
+              <div class="preview-textarea">Вставь текст, чтобы узнать его характеристики...</div>
+              <div class="preview-stats"><span>Слова: <b>24</b></span><span>Символы: <b>138</b></span><span>Предложения: <b>3</b></span></div>
+              <div class="preview-note">Подсчёт слов, символов и структуры текста</div>
+            </a>
+            <a class="work-name" href="projects/text-analyzer.html">Анализатор текста</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="container contact-grid">
+        <div>
+          <h2>Контакты</h2>
+          <p class="section-intro">Для связи можно воспользоваться электронной почтой или телефоном.</p>
+          <div class="contact-list">
+            <a href="mailto:irbsss01@gmail.com"><strong>Email</strong><span>irbsss01@gmail.com</span></a>
+            <a href="tel:+79121490862"><strong>Телефон</strong><span>+7 912 149 08 62</span></a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate data-recipient="irbsss01@gmail.com">
+          <h3>Написать сообщение</h3>
+          <label for="name">Имя</label>
+          <input id="name" name="name" type="text" placeholder="Ваше имя" autocomplete="name" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="Ваш Email" autocomplete="email" required>
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message" rows="4" placeholder="Текст сообщения" required></textarea>
+          <button class="button" type="submit">Отправить</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite">После проверки откроется почтовая программа с готовым письмом.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Моё портфолио</span>
+      <div class="footer-links">
+        <a href="https://vk.com/s9u11" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте">
+          <img src="assets/vk-icon.svg" alt="" width="22" height="22"><span>ВКонтакте</span>
+        </a>
+        <a href="https://t.me/s99u1" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+          <img src="assets/telegram-icon.svg" alt="" width="22" height="22"><span>Telegram</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
