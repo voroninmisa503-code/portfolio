@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Анализатор текста</title>
+  <link rel="stylesheet" href="project.css">
+  <script src="text-analyzer.js" defer></script>
+</head>
+<body>
+  <main class="project project-wide">
+    <a class="back" href="../index.html#portfolio">← Вернуться в портфолио</a>
+    <h1>Анализатор текста</h1>
+    <p class="description">Подсчитывает слова, символы, предложения и абзацы в тексте.</p>
+    <section class="app-area">
+      <label class="field-label" for="sourceText">Введи или вставь текст</label>
+      <textarea id="sourceText" rows="9" placeholder="Начни печатать или вставь сюда свой текст..." spellcheck="true"></textarea>
+      <div class="actions">
+        <button id="clearText" class="secondary" type="button">Очистить текст</button>
+      </div>
+      <div class="stats-grid" aria-live="polite">
+        <div class="stat-box"><span id="wordCount" class="stat-value">0</span><span class="stat-label">Слов</span></div>
+        <div class="stat-box"><span id="charCount" class="stat-value">0</span><span class="stat-label">Символов</span></div>
+        <div class="stat-box"><span id="charNoSpaces" class="stat-value">0</span><span class="stat-label">Без пробелов</span></div>
+        <div class="stat-box"><span id="sentenceCount" class="stat-value">0</span><span class="stat-label">Предложений</span></div>
+        <div class="stat-box"><span id="paragraphCount" class="stat-value">0</span><span class="stat-label">Абзацев</span></div>
+      </div>
+      <p id="status" class="status" role="status" aria-live="polite">Статистика обновляется автоматически при вводе.</p>
+    </section>
+  </main>
+</body>
+</html>

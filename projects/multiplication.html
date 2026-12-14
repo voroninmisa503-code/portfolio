@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тренажёр умножения</title>
+  <link rel="stylesheet" href="project.css">
+  <script src="multiplication.js" defer></script>
+</head>
+<body>
+  <main class="project">
+    <a class="back" href="../index.html#portfolio">← Вернуться в портфолио</a>
+    <h1>Тренажёр умножения</h1>
+    <p class="description">Небольшое упражнение для тренировки таблицы умножения.</p>
+    <section class="app-area" aria-label="Задание на умножение">
+      <p id="question" style="font-size:30px;font-weight:bold;text-align:center;margin:0 0 16px;">7 × 8 = ?</p>
+      <form id="answerForm" style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+        <input id="answer" type="number" placeholder="Твой ответ" aria-label="Ответ" required>
+        <button type="submit">Проверить</button>
+      </form>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <button id="next" class="secondary" type="button">Следующий пример</button>
+    </section>
+  </main>
+</body>
+</html>
